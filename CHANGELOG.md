@@ -4,7 +4,7 @@ All notable changes to `@sakuzu/kasane` are recorded here. This file follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The package follows semantic versioning, and
 each version published is tagged `vX.Y.Z`.
 
-## [Unreleased]
+## [1.0.0] - 2026-12-25
 
 The first version.
 
@@ -34,4 +34,4 @@ What to know before you use it:
 - The ids of deleted rows are kept until `forgetIds` is called
 - What is in memory is all there is: Kasane saves nothing
 
-[Unreleased]: https://github.com/sakuzu/kasane-ts/commits/main
+[1.0.0]: https://github.com/sakuzu/kasane-ts/releases/tag/v1.0.0

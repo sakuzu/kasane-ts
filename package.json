@@ -1,6 +1,6 @@
 {
   "name": "@sakuzu/kasane",
-  "version": "1.0.0-draft.0",
+  "version": "1.0.0",
   "description": "The TypeScript implementation of Kasane: rows held as tables of columns in memory, in pages of typed arrays.",
   "keywords": [
     "kasane",
@@ -22,7 +22,6 @@
   "bugs": {
     "url": "https://github.com/sakuzu/kasane-ts/issues"
   },
-  "private": true,
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
