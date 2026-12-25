@@ -1,0 +1,78 @@
+{
+  "name": "@sakuzu/kasane",
+  "version": "1.0.0-draft.0",
+  "description": "The TypeScript implementation of Kasane: rows held as tables of columns in memory, in pages of typed arrays.",
+  "keywords": [
+    "kasane",
+    "columnar",
+    "columns",
+    "rows",
+    "tables",
+    "typed-arrays",
+    "in-memory",
+    "spatial-index"
+  ],
+  "license": "Apache-2.0",
+  "author": "SAKAIDA Atsushi",
+  "homepage": "https://github.com/sakuzu/kasane-ts#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sakuzu/kasane-ts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sakuzu/kasane-ts/issues"
+  },
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./render": {
+      "types": "./dist/render.d.ts",
+      "import": "./dist/render.js",
+      "default": "./dist/render.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "rm -rf dist tsconfig.build.tsbuildinfo && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check src scripts && node scripts/spdx.mjs && markdownlint --ignore node_modules \"**/*.md\" && node scripts/check-neutral.mjs && node scripts/check-size.mjs",
+    "test": "vitest run",
+    "docs:api": "typedoc",
+    "check:documents": "node scripts/check-documents.mjs",
+    "check:package": "publint && rm -rf .pack && mkdir -p .pack && npm pack --ignore-scripts --pack-destination .pack >/dev/null && attw .pack/*.tgz --profile esm-only && node scripts/check-entries.mjs && rm -rf .pack",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@sakuzu/tabane": "^1.0.0",
+    "rbush": "^4.0.1"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
+    "@biomejs/biome": "2.5.11",
+    "@types/node": "^24.19.1",
+    "@types/rbush": "^4.0.0",
+    "markdownlint-cli": "^0.49.1",
+    "publint": "^0.3.25",
+    "typedoc": "0.28.20",
+    "typescript": "6.0.3",
+    "vitest": "^4.1.11"
+  }
+}

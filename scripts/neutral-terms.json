@@ -1,0 +1,43 @@
+{
+  "description": "What the core of this repository does not know: the meaning of coordinates, the earth, a product and a device. A word of `words` is not a token anywhere in the core. A word of `proseWords` is not a token of a text: a Markdown file, or a comment of code (the code itself may hold it, as a type or a method). A string of `substrings` is not found anywhere in the core, as it is. A text is cut into tokens at every character that is not an ASCII letter or digit, then between a lower-case and an upper-case letter, before the last upper-case letter of a run followed by a lower-case one, and between a letter and a digit; the tokens are lower-cased. `cases` are examples of the cut that every implementation of the check passes. Names of particular products and libraries are not in this list, which would then name them: a product keeps its own list, and a maintainer links it into scripts/terms.local/ (which git ignores), where the check reads the `words`, `proseWords` and `substrings` of every file.",
+  "words": [
+    "longitude",
+    "latitude",
+    "lng",
+    "lat",
+    "lnglat",
+    "wgs",
+    "enu",
+    "north",
+    "east",
+    "bearing",
+    "mercator",
+    "zoom",
+    "geo",
+    "geojson",
+    "geodesic",
+    "ellipsoid",
+    "browser",
+    "tab",
+    "tabs"
+  ],
+  "proseWords": [],
+  "substrings": ["経度", "緯度", "地図", "方位", "タブ", "ブラウザー", "the library"],
+  "cases": [
+    { "text": "GeoJSON", "tokens": ["geo", "json"] },
+    { "text": "lngLat", "tokens": ["lng", "lat"] },
+    { "text": "eastFactor", "tokens": ["east", "factor"] },
+    { "text": "WGS84", "tokens": ["wgs", "84"] },
+    { "text": "@types/geojson", "tokens": ["types", "geojson"] },
+    { "text": "block-store-v2", "tokens": ["block", "store", "v", "2"] },
+    { "text": "HTTPServer", "tokens": ["http", "server"] },
+    { "text": "parseJSONValue", "tokens": ["parse", "json", "value"] },
+    { "text": "utf8Column", "tokens": ["utf", "8", "column"] },
+    { "text": "3D", "tokens": ["3", "d"] },
+    { "text": "Tabane", "tokens": ["tabane"] },
+    { "text": "the tab_id of a TAB", "tokens": ["the", "tab", "id", "of", "a", "tab"] },
+    { "text": "angleDegrees, set-many", "tokens": ["angle", "degrees", "set", "many"] },
+    { "text": "経度と lat", "tokens": ["lat"] },
+    { "text": "", "tokens": [] }
+  ]
+}

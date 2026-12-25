@@ -1,0 +1,14 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPoints": ["src/index.ts", "src/render.ts"],
+  "tsconfig": "tsconfig.build.json",
+  "out": ".site",
+  "name": "@sakuzu/kasane",
+  "readme": "README.md",
+  "projectDocuments": ["docs/usage.md", "docs/render.md"],
+  "excludeInternal": true,
+  "excludePrivate": true,
+  "includeVersion": true,
+  "treatWarningsAsErrors": true,
+  "validation": { "notExported": true, "invalidLink": true, "notDocumented": true }
+}
