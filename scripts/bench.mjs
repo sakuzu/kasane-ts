@@ -90,9 +90,11 @@ function round(count) {
   const some = Int32Array.from({ length: SAMPLE }, (_, i) => all[i * step]);
   // A box that a tenth of the rows meet
   const edge = side * 10 * Math.sqrt(0.1);
-  timed('find the rows of a box (a tenth of them)', () =>
-    table.listVisibleRowRefs([0, 0, edge, edge]),
-  );
+  for (const name of [
+    'find the rows of a box (a tenth of them), the first time',
+    'find them again',
+  ])
+    timed(name, () => table.listVisibleRowRefs([0, 0, edge, edge]));
   timed(`read 3 fields of ${SAMPLE} rows`, () =>
     tables.readValues(some, ['outline', 'kind', 'data:height']),
   );

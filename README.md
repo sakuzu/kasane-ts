@@ -70,6 +70,7 @@ console.log(change.rows.tables.get('floor-1')?.fields); // Set { 'data:height' }
 - [Using kasane-ts](docs/usage.md): write and read rows, order, group and delete them, and build pages
   in a Worker
 - [Drawing the rows](docs/render.md): read the pages as they are, and draw again only what changed
+- [Performance](docs/performance.md): the time and the memory to expect, and how to measure them
 - [The reference of the API](https://sakuzu.github.io/kasane-ts/)
 - [A guide to Kasane](https://github.com/sakuzu/kasane/blob/main/GUIDE.md), and its
   [specification](https://github.com/sakuzu/kasane/blob/main/SPEC.md)

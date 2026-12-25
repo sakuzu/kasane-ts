@@ -68,6 +68,7 @@ console.log(change.rows.tables.get('floor-1')?.fields); // Set { 'data:height' }
 - [kasane-ts の使い方](docs/usage.ja.md): 行を書き、読み、並べ、グループにし、消します。Worker での
   ページの作り方もあります
 - [行を描く](docs/render.ja.md): ページをそのまま読み、変わった物だけを描き直します
+- [性能の目安](docs/performance.ja.md): かかる時間とメモリーの目安と、測り方です
 - [API のリファレンス](https://sakuzu.github.io/kasane-ts/) (英語)
 - [Kasane のガイド](https://github.com/sakuzu/kasane/blob/main/GUIDE.ja.md) と
   [仕様](https://github.com/sakuzu/kasane/blob/main/SPEC.md) (仕様は英語)
